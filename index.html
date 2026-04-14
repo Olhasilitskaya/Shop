@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lumière Parfum | Интернет-магазин парфюмерии</title>
+  <meta name="description" content="Интернет-магазин оригинальной парфюмерии. Женские, мужские и нишевые ароматы с доставкой по Украине." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Оригинальная парфюмерия</span>
+      <span>Доставка по Украине</span>
+      <span>Оплата картой и наложенным платежом</span>
+    </div>
+  </div>
+
+  <header class="header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="logo">Lumière <span>Parfum</span></a>
+
+      <nav class="nav">
+        <a href="#catalog">Каталог</a>
+        <a href="#brands">Бренды</a>
+        <a href="#benefits">Преимущества</a>
+        <a href="#about">О нас</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <label class="search-box">
+          <input type="search" id="searchInput" placeholder="Найти аромат или бренд" />
+        </label>
+        <button class="cart-btn" id="cartToggle">Корзина <span id="cartCount">0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Премиальные ароматы на каждый день</span>
+          <h1>Интернет-магазин парфюмерии с атмосферой бутика</h1>
+          <p>
+            Подберите аромат под настроение, сезон и стиль. В каталоге собраны женские,
+            мужские и унисекс-композиции от культовых и нишевых брендов.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#catalog">Смотреть каталог</a>
+            <a class="btn btn-secondary" href="#bestsellers">Хиты продаж</a>
+          </div>
+          <ul class="hero-features">
+            <li>100% оригинальная продукция</li>
+            <li>Быстрая отправка по Украине</li>
+            <li>Подарочная упаковка по запросу</li>
+          </ul>
+        </div>
+        <div class="hero-card">
+          <div class="hero-badge">-15% на первый заказ</div>
+          <h2>Tom Ford, Chanel, Dior, Xerjoff</h2>
+          <p>Собрали коллекцию ароматов, которые звучат дорого, чисто и запоминаются с первых нот.</p>
+          <div class="hero-mini-grid">
+            <article>
+              <strong>200+</strong>
+              <span>ароматов в наличии</span>
+            </article>
+            <article>
+              <strong>4.9/5</strong>
+              <span>средняя оценка клиентов</span>
+            </article>
+            <article>
+              <strong>24 ч</strong>
+              <span>на обработку заказа</span>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="bestsellers">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Подборка</span>
+            <h2>Хиты продаж</h2>
+          </div>
+          <p>Самые востребованные ароматы, которые выбирают для себя и в подарок.</p>
+        </div>
+        <div class="cards-grid promo-grid">
+          <article class="promo-card">
+            <span>Женская парфюмерия</span>
+            <h3>Нежные, шлейфовые, соблазнительные</h3>
+            <p>От чистых цветочных композиций до густых восточных ароматов на вечер.</p>
+          </article>
+          <article class="promo-card">
+            <span>Мужская парфюмерия</span>
+            <h3>Статусные и свежие ароматы</h3>
+            <p>Древесные, фужерные и кожаные композиции с уверенным характером.</p>
+          </article>
+          <article class="promo-card">
+            <span>Нишевая коллекция</span>
+            <h3>Не как у всех</h3>
+            <p>Редкие сочетания нот, сложное раскрытие и запоминающийся шлейф.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section muted" id="catalog">
+      <div class="container">
+        <div class="section-head section-head-stack">
+          <div>
+            <span class="eyebrow">Каталог</span>
+            <h2>Выберите свой аромат</h2>
+          </div>
+          <p>Фильтруйте по полу, бренду и формату, чтобы быстрее найти нужную композицию.</p>
+        </div>
+
+        <div class="filters">
+          <select id="genderFilter">
+            <option value="all">Пол: все</option>
+            <option value="Женский">Женский</option>
+            <option value="Мужской">Мужской</option>
+            <option value="Унисекс">Унисекс</option>
+          </select>
+          <select id="brandFilter">
+            <option value="all">Бренд: все</option>
+          </select>
+          <select id="typeFilter">
+            <option value="all">Тип: все</option>
+            <option value="Парфюмированная вода">Парфюмированная вода</option>
+            <option value="Туалетная вода">Туалетная вода</option>
+            <option value="Extrait de Parfum">Extrait de Parfum</option>
+          </select>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="brands">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Бренды</span>
+            <h2>Любимые марки наших клиентов</h2>
+          </div>
+          <p>Классика, люкс и ниша в одном каталоге.</p>
+        </div>
+        <div class="brand-list">
+          <span>Dior</span>
+          <span>Chanel</span>
+          <span>Tom Ford</span>
+          <span>Xerjoff</span>
+          <span>Maison Francis Kurkdjian</span>
+          <span>Yves Saint Laurent</span>
+          <span>Byredo</span>
+          <span>Initio</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section muted" id="benefits">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Почему выбирают нас</span>
+            <h2>Сервис, который хочется рекомендовать</h2>
+          </div>
+        </div>
+        <div class="cards-grid benefit-grid">
+          <article class="info-card">
+            <h3>Только оригиналы</h3>
+            <p>Работаем с проверенными поставщиками и тщательно контролируем каждую поставку.</p>
+          </article>
+          <article class="info-card">
+            <h3>Помогаем с выбором</h3>
+            <p>Подскажем аромат по любимым нотам, образу, сезону или бюджету.</p>
+          </article>
+          <article class="info-card">
+            <h3>Быстрая доставка</h3>
+            <p>Отправка по Украине удобными службами доставки, аккуратная упаковка каждого заказа.</p>
+          </article>
+          <article class="info-card">
+            <h3>Приятные бонусы</h3>
+            <p>Скидка на первый заказ, подарочные наборы и персональные предложения для постоянных клиентов.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Отзывы</span>
+            <h2>Что говорят клиенты</h2>
+          </div>
+        </div>
+        <div class="cards-grid review-grid">
+          <article class="review-card">
+            <p>Заказывала Baccarat Rouge в подарок. Всё пришло красиво упаковано, аромат оригинальный, доставка быстрая.</p>
+            <strong>Анна, Киев</strong>
+          </article>
+          <article class="review-card">
+            <p>Очень удобный каталог, быстро нашёл мужской аромат на каждый день. Менеджер реально помог, а не просто продал.</p>
+            <strong>Максим, Днепр</strong>
+          </article>
+          <article class="review-card">
+            <p>Понравилось, что есть и люкс, и ниша. Уже третий заказ, всегда всё чётко по срокам.</p>
+            <strong>Ирина, Львов</strong>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section muted" id="about">
+      <div class="container about-grid">
+        <div>
+          <span class="eyebrow">О нас</span>
+          <h2>Lumière Parfum</h2>
+          <p>
+            Мы сделали магазин для тех, кто любит ароматы не только за бренд, но и за эмоцию, настроение и вайб.
+            Здесь легко выбрать дневной парфюм, аромат для свидания, деловой встречи или подарка близкому человеку.
+          </p>
+          <p>
+            В основе магазина понятная навигация, честные описания и акцент на сервис. Наша задача простая:
+            чтобы покупка духов онлайн была такой же приятной, как визит в красивый парфюмерный бутик.
+          </p>
+        </div>
+        <div class="about-box">
+          <h3>Доставка и оплата</h3>
+          <ul>
+            <li>Новая Почта, Укрпочта, курьер по городу</li>
+            <li>Оплата картой онлайн или наложенным платежом</li>
+            <li>Самовывоз по договорённости</li>
+            <li>Обмен и возврат по действующему законодательству</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contacts">
+    <div class="container footer-grid">
+      <div>
+        <a href="#top" class="logo">Lumière <span>Parfum</span></a>
+        <p>Интернет-магазин оригинальной парфюмерии с доставкой по Украине.</p>
+      </div>
+      <div>
+        <h3>Контакты</h3>
+        <p>+380 99 123 45 67</p>
+        <p>hello@lumiereparfum.ua</p>
+        <p>Пн-Вс: 09:00 - 20:00</p>
+      </div>
+      <div>
+        <h3>Разделы</h3>
+        <p><a href="#catalog">Каталог</a></p>
+        <p><a href="#brands">Бренды</a></p>
+        <p><a href="#about">О нас</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="cart-header">
+      <h2>Корзина</h2>
+      <button id="cartClose" class="icon-btn">✕</button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Итого</span>
+        <strong id="cartTotal">0 грн</strong>
+      </div>
+      <form class="checkout-form">
+        <input type="text" placeholder="Ваше имя" />
+        <input type="tel" placeholder="Телефон" />
+        <select>
+          <option>Новая Почта</option>
+          <option>Укрпочта</option>
+          <option>Курьер</option>
+        </select>
+        <button type="button" class="btn btn-primary btn-full">Оформить заказ</button>
+      </form>
+    </div>
+  </aside>
+
+  <div class="overlay" id="overlay"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
